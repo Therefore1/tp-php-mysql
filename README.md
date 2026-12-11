@@ -1,19 +1,15 @@
-# Travaux pratiques PHP et MySQL
+# TP 02 · Formulaire de contact avec CAPTCHA
 
-Trois exercices de développement web dynamique. Chaque branche contient le code et les instructions pour lancer son TP.
+Avant de valider un message pour le club informatique, il faut résoudre une addition. PHP tire les deux nombres au hasard et garde le défi en session. Le bouton « Changer le calcul » conserve le texte déjà saisi.
 
-| Sujet | Branche |
-| --- | --- |
-| TP 01 · Annuaire des étudiants avec MySQL | [tp01-crud](https://github.com/Therefore1/tp-php-mysql/tree/tp01-crud) |
-| TP 02 · Formulaire de contact avec CAPTCHA | [tp02-captcha](https://github.com/Therefore1/tp-php-mysql/tree/tp02-captcha) |
-| TP 04 · Validation d’un formulaire d’inscription | [tp04-formulaire](https://github.com/Therefore1/tp-php-mysql/tree/tp04-formulaire) |
+## Lancement
 
-## Récupérer un TP
+Depuis la branche `tp02-captcha`, avec PHP 8 et l’extension `mbstring` activée, exécuter `php -S localhost:8000` puis ouvrir [le formulaire](http://localhost:8000). Avec XAMPP, on peut aussi copier les fichiers dans `htdocs/contact`, démarrer Apache et ouvrir [la page XAMPP](http://localhost/contact/).
 
-```bash
-git clone https://github.com/Therefore1/tp-php-mysql.git
-cd tp-php-mysql
-git switch tp01-crud
-```
+## Essai
 
-Pour ouvrir un autre TP, remplacer `tp01-crud` par le nom de sa branche. Suivre ensuite le README de la branche choisie.
+1. Saisir un nom et un message, puis donner une réponse incorrecte. Un nouveau calcul apparaît avec le message d’erreur.
+2. Cliquer sur « Changer le calcul ». Le nom et le message restent dans le formulaire.
+3. Répondre au nouveau calcul et envoyer. La page affiche le message validé et propose d’en écrire un autre.
+
+Le récapitulatif utilise la session PHP. Cet exercice fonctionne sans service de messagerie ni base de données.
