@@ -1,0 +1,17 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #f4f6f8; color: #20313b; font: 16px/1.5 system-ui, sans-serif; }
+main { max-width: 48rem; margin: 3rem auto; padding: 0 1rem; }
+h1, h2 { line-height: 1.2; }
+h2 { font-size: 1.2rem; }
+section { margin: 1rem 0; padding: 1.4rem; background: white; border: 1px solid #d8e0e4; border-radius: .6rem; }
+label { display: block; margin-top: .8rem; font-weight: 600; }
+input, textarea { width: 100%; margin: .25rem 0; padding: .6rem; font: inherit; border: 1px solid #94a4ae; border-radius: .3rem; }
+textarea { min-height: 7rem; }
+button { margin: .7rem .4rem .2rem 0; padding: .5rem .9rem; background: #175f65; color: white; border: 0; border-radius: .3rem; font: inherit; cursor: pointer; }
+a { color: #175f65; }
+.erreur { color: #982b33; margin: .25rem 0; }
+.succes { color: #17583c; background: #e4f2e9; padding: .7rem; border-radius: .3rem; }
+.tableau { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; padding: .55rem; border-bottom: 1px solid #d8e0e4; }
+.danger { background: #914047; }

@@ -1,19 +1,18 @@
-# Travaux pratiques PHP et MySQL
+# TP 01 · Annuaire des étudiants
 
-Trois exercices de développement web dynamique. Chaque branche contient le code et les instructions pour lancer son TP.
+Un étudiant possède un nom complet et une adresse e-mail unique. On peut ajouter sa fiche, la retrouver par nom ou e-mail, la modifier et la supprimer après confirmation.
 
-| Sujet | Branche |
-| --- | --- |
-| TP 01 · Annuaire des étudiants avec MySQL | [tp01-crud](https://github.com/Therefore1/tp-php-mysql/tree/tp01-crud) |
-| TP 02 · Formulaire de contact avec CAPTCHA | [tp02-captcha](https://github.com/Therefore1/tp-php-mysql/tree/tp02-captcha) |
-| TP 04 · Validation d’un formulaire d’inscription | [tp04-formulaire](https://github.com/Therefore1/tp-php-mysql/tree/tp04-formulaire) |
+## Lancement avec XAMPP
 
-## Récupérer un TP
+1. Démarrer MySQL et Apache dans XAMPP.
+2. Ouvrir phpMyAdmin et importer `base.sql`. Le script crée la base `tp_annuaire` et la table `etudiants`.
+3. Copier les fichiers de cette branche dans `C:\xampp\htdocs\annuaire`.
+4. Ouvrir [l’annuaire](http://localhost/annuaire/).
 
-```bash
-git clone https://github.com/Therefore1/tp-php-mysql.git
-cd tp-php-mysql
-git switch tp01-crud
-```
+La connexion utilise les paramètres locaux habituels de XAMPP (port 3306, utilisateur `root`, mot de passe vide). Pour une autre configuration, définir `DB_HOST`, `DB_PORT`, `DB_USER` et `DB_PASSWORD` dans l’environnement de PHP.
 
-Pour ouvrir un autre TP, remplacer `tp01-crud` par le nom de sa branche. Suivre ensuite le README de la branche choisie.
+Avec PHP 8, les extensions `pdo_mysql` et `mbstring`, on peut aussi importer le SQL puis lancer `php -S localhost:8000` depuis la branche et ouvrir [la page locale](http://localhost:8000).
+
+## Essai
+
+Ajouter « Lina Amrani » avec `lina@example.org`, chercher « Amrani », puis modifier l’adresse. Cliquer sur « Supprimer » et confirmer sur la page suivante. Le tableau revient à son état initial.
